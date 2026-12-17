@@ -1,0 +1,12 @@
+PROTOCOL.md
+PROTOCOL.sha256
+SAFE_TO_PUBLISH.txt
+code/core.py
+code/fetch.py
+code/analyse.py
+code/pilot_zarin.py
+tests/test_core.py
+pilot/pilot_2017_2018.csv
+pilot/pilot_2017_2018.csv.meta.json
+pilot/pilot_zarin.json
+pilot/pilot_results.json

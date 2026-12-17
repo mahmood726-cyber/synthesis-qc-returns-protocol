@@ -1,0 +1,175 @@
+{
+ "by_year": {
+  "2017": {
+   "primary": {
+    "proportion": 0.7922480620155039,
+    "events": 3066,
+    "n": 3870
+   },
+   "ci95": [
+    0.765807962529274,
+    0.8158467566390945
+   ],
+   "unknown": 0,
+   "unknown_as_met": 0.7922480620155039,
+   "unknown_as_not_met": 0.7922480620155039,
+   "posted_only": {
+    "proportion": 0.764774722059684,
+    "events": 2614,
+    "n": 3418
+   },
+   "without_unposted_cancelled": {
+    "proportion": 0.787694745180882,
+    "events": 2983,
+    "n": 3787
+   },
+   "not_met_by_days": {
+    "30": {
+     "proportion": 0.7488372093023256,
+     "events": 2898,
+     "n": 3870
+    },
+    "90": {
+     "proportion": 0.5467700258397933,
+     "events": 2116,
+     "n": 3870
+    },
+    "180": {
+     "proportion": 0.43359173126614986,
+     "events": 1678,
+     "n": 3870
+    },
+    "330": {
+     "proportion": 0.317312661498708,
+     "events": 1228,
+     "n": 3870
+    }
+   },
+   "strata": {
+    "industry": {
+     "proportion": 0.729405346426623,
+     "events": 1337,
+     "n": 1833
+    },
+    "not_industry": {
+     "proportion": 0.8487972508591065,
+     "events": 1729,
+     "n": 2037
+    },
+    "interventional": {
+     "proportion": 0.790052212146194,
+     "events": 2875,
+     "n": 3639
+    },
+    "other_study_type": {
+     "proportion": 0.8268398268398268,
+     "events": 191,
+     "n": 231
+    },
+    "sponsor_1": {
+     "proportion": 0.8822463768115942,
+     "events": 487,
+     "n": 552
+    },
+    "sponsor_2_19": {
+     "proportion": 0.8116036505867015,
+     "events": 1245,
+     "n": 1534
+    },
+    "sponsor_20_plus": {
+     "proportion": 0.7477578475336323,
+     "events": 1334,
+     "n": 1784
+    }
+   }
+  },
+  "2018": {
+   "primary": {
+    "proportion": 0.8045857217300677,
+    "events": 3088,
+    "n": 3838
+   },
+   "ci95": [
+    0.7818579766536965,
+    0.8283621140763998
+   ],
+   "unknown": 2,
+   "unknown_as_met": 0.8041666666666667,
+   "unknown_as_not_met": 0.8046875,
+   "posted_only": {
+    "proportion": 0.7860810039931546,
+    "events": 2756,
+    "n": 3506
+   },
+   "without_unposted_cancelled": {
+    "proportion": 0.8025796262174256,
+    "events": 3049,
+    "n": 3799
+   },
+   "not_met_by_days": {
+    "30": {
+     "proportion": 0.7557291666666667,
+     "events": 2902,
+     "n": 3840
+    },
+    "90": {
+     "proportion": 0.5111979166666667,
+     "events": 1963,
+     "n": 3840
+    },
+    "180": {
+     "proportion": 0.39921875,
+     "events": 1533,
+     "n": 3840
+    },
+    "330": {
+     "proportion": 0.25729166666666664,
+     "events": 988,
+     "n": 3840
+    }
+   },
+   "strata": {
+    "industry": {
+     "proportion": 0.727164887307236,
+     "events": 1226,
+     "n": 1686
+    },
+    "not_industry": {
+     "proportion": 0.8652416356877324,
+     "events": 1862,
+     "n": 2152
+    },
+    "interventional": {
+     "proportion": 0.8004980630879911,
+     "events": 2893,
+     "n": 3614
+    },
+    "other_study_type": {
+     "proportion": 0.8705357142857143,
+     "events": 195,
+     "n": 224
+    },
+    "sponsor_1": {
+     "proportion": 0.8661538461538462,
+     "events": 563,
+     "n": 650
+    },
+    "sponsor_2_19": {
+     "proportion": 0.8188976377952756,
+     "events": 1248,
+     "n": 1524
+    },
+    "sponsor_20_plus": {
+     "proportion": 0.7674278846153846,
+     "events": 1277,
+     "n": 1664
+    }
+   }
+  }
+ },
+ "flow": {
+  "posted": 6926,
+  "unposted_cancelled": 122,
+  "unposted_returned": 662
+ }
+}

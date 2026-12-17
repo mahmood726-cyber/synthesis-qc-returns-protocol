@@ -1,0 +1,21 @@
+{
+ "industry": {
+  "records": 3520,
+  "known": 3519,
+  "met_first": 956,
+  "success": 0.27166808752486504,
+  "success_posted_only": 0.2905775075987842
+ },
+ "not_industry": {
+  "records": 4190,
+  "known": 4189,
+  "met_first": 598,
+  "success": 0.14275483408928147,
+  "success_posted_only": 0.16455696202531644
+ },
+ "flow": {
+  "posted": 6926,
+  "unposted_cancelled": 122,
+  "unposted_returned": 662
+ }
+}
